@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>[ PROJECTS ]</title>
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="projects.css">
+    <link rel="stylesheet" href="../project-carousel.css">
+    <script defer src="js/site-util.js"></script>
+    <script defer src="js/component/toolbar.js"></script>
+    <script defer src="js/reduced-motion.js"></script>
+    <script defer src="../data.js"></script>
+    <script defer src="js/projects.js"></script>
+</head>
+<body class="rm-pause">
+    <tool-bar></tool-bar>
+    <div class="gd-bg rm-pause" aria-hidden="true"></div>
+    <div class="gd-overlay" aria-hidden="true"></div>
+    <main class="page-wrap project-index">
+        <h1>Projects</h1>
+        <div class="project-grid" data-project-list></div>
+        <noscript><p>Enable JavaScript to view the project list.</p></noscript>
+    </main>
+    <template id="project-card-template">
+        <div class="project-cover"></div>
+        <div class="project-card-copy">
+            <h2 class="project-name"></h2>
+            <p class="project-meta"></p>
+            <p class="project-description"></p>
+            <div class="project-card-tags"></div>
+        </div>
+    </template>
+</body>
+</html>

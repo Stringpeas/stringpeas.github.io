@@ -1315,10 +1315,12 @@
 				justify-content: unset;
 			}
 		}
-	#guestbook .portal-name { white-space: nowrap; }
-#guestbook .portal-node { transform: translateX(10px) translateY(10px); }
-#contact .portal-indicator { transform: translateX(-50px); }
-</style>
+		#guestbook .portal-name { white-space: nowrap; }
+		@media screen and (min-width: 851px) {
+			#guestbook .portal-node { transform: translateX(10px) translateY(10px); }
+			#contact .portal-indicator { transform: translateX(-50px); }
+		}
+	</style>
 </head>
 	<body>
 		<div class="container">

@@ -753,7 +753,7 @@ h3.cv-item-title::before {
 }
 .info-card h2 { margin-top: 0; margin-bottom: 1.5rem; }
 .info-card h2 a { border-bottom: 0; }
-.info-card p { font-size: 1.05rem; line-height: 1.75; margin-bottom: 0; text-align: justify; }
+.info-card p { font-size: 1.05rem; line-height: 1.75; margin-bottom: 0; }
 
 /* --- Card Grids --- */
 .card-grid { display: grid; grid-template-columns: 1fr; gap: 1.5rem; }
@@ -840,7 +840,7 @@ h3.cv-item-title::before {
     line-height: 1.7;
 }
 .project p, .project-detail p {
-    text-align: justify;
+}
 }
 .project-metadata .skill-tags, .project-detail-metadata .skill-tags {
     margin-bottom: 0 !important;
